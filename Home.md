@@ -1,1 +1,1 @@
-Welcome to the mensabot wiki!
+Readme hier reinkopieren oder seite löschen?
