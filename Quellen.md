@@ -1,3 +1,7 @@
+## Python
+* python-telegram-bot
+* sqlalchemy
+
 ## Grafik
 * Logo - Kochmütze: https://openclipart.org/detail/17057/toque
 * Logo - Burger: https://openclipart.org/detail/9079/fast-food-lunchdinner-hamburger
