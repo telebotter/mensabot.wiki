@@ -1,19 +1,21 @@
 # v0.2
-* logging statt print
-* /config dialog
-* website installiert
+* /config dialog (#21)
+* website online
+
+
+* logging verwenden (#14)
 
 ## v0.1.1
-* Bugfix 
+* Bugfix (usr_abo_job bei Programmstart)
+
 # v0.1 
-### Frontend:
 * Grünkohl und Weihnachtsessenalarm
 * Essen zu bestimmten Tagen abrufen
 * Infofeed zu eigener Uhrzeit
 * Neues Anzeigebild
 * Projektwebsite erstellt
-### Backend:
+
 * Nach GitHub umgezogen
-* Telebotter gegründet
-* Angefangen in ini-file auszulagern
-* Umstieg auf sqlalchemy
+* Telebotter gegründet (#11)
+* Angefangen in ini-file auszulagern (#9)
+* Umstieg auf sqlalchemy (#10)
