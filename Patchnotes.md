@@ -1,6 +1,7 @@
 # v0.2
 * /config dialog (#21)
 * website online
+* /favfood einstellbare Lieblingsessen
 
 
 * logging verwenden (#14)
