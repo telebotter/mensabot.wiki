@@ -8,7 +8,7 @@
 * Logo - Bot: https://openclipart.org/detail/174781/mustachebot
 * Logo - Bot original: https://openclipart.org/detail/170101/cartoon-robot
 * Logo - Bike: https://openclipart.org/detail/171123/yellow-speed-bike
-* Logo - Background: 
+* Logo - Background: https://openclipart.org/detail/230991/girl-and-boy-canoeing-in-idyllic-landscape
 
 ## Daten
 * Mensainfos: http://openmensa.org
