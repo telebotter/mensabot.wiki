@@ -9,6 +9,7 @@
 * Logo - Bot original: https://openclipart.org/detail/170101/cartoon-robot
 * Logo - Bike: https://openclipart.org/detail/171123/yellow-speed-bike
 * Logo - Background: https://openclipart.org/detail/230991/girl-and-boy-canoeing-in-idyllic-landscape
+* Logo - Paper plane: https://openclipart.org/detail/21982/paper-plane
 
 ## Daten
 * Mensainfos: http://openmensa.org
